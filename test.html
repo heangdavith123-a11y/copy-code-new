@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+      const product = {
+        name : 'scoke',
+        price : 3
+
+      };
+      console.log(product);
+      
+      const product1 ={
+        name : 'shirt',
+        ['delivery-time'] : '1day',
+        rating:{
+            star :4.5,
+            count:87
+        },
+        fun : function(){
+            console.log("this is function.");
+        }
+      }
+      console.log(product1.name);
+      console.log(product1['name']);
+      console.log(product1['delivery-time']);
+      console.log(product1.rating);
+      console.log(product1.rating.star)
+      product1.fun();
+      console.log( typeof console.log);
+
+      //json
+      //conver javascript to JSON object
+     console.log( JSON.stringify(product1));
+     //conver JSON  javascript obj
+     const jsonstring = JSON.stringify(product1);
+     console.log(jsonstring);
+
+     const person ={
+        name :"davith",
+        age:23,
+        gender:"male"
+
+     };
+     for (let key in person){
+        console.log('${key} : ${person[key]}');
+     }
+     console.log(document.body.innerHTML);
+    </script>
+</body>
+</html>
